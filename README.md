@@ -13,7 +13,7 @@ When does the ability to help become a duty? Can a society reward skill without 
 | Mixed exam | 31 | Review every answer after submission |
 | 11 individual quizzes | 5 per work | Immediate explanations and missed-question retries |
 
-Every question includes a short study passage. The passages are original paraphrases or hypothetical applications. They are not quotations. Questions and choices shuffle on each new attempt. Progress stays in the current browser.
+Questions test the readings directly, without a supplied passage. [Review notes for all 11 works](https://leozhang8654.github.io/wealth-and-class/#notes) before starting or after checking your answers. Questions and choices shuffle on each new attempt. Progress stays in the current browser.
 
 ## Six routes through the unit
 
